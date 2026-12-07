@@ -1,0 +1,17 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+node_modules/
+.env
+*.log
+.idea/
+.vscode/
+build/
+dist/
+currencyDataset/
+10 Rupees/
+currency_model.keras
+currency_model_1.keras
