@@ -70,4 +70,4 @@ print(class_names[int(np.argmax(probs))], f"({probs.max():.1%})")
 
 ## 👤 Author
 
-**Waleed Anis**: Karachi, Pakistan · [GitHub](https://github.com/waleedanis5)
+**Waleed Anis**: Karachi, Pakistan · [GitHub](https://github.com/waleed-anis)
